@@ -5,8 +5,11 @@ import { Link, useNavigate } from "react-router-dom"
 export default function Chat() {
   const [msg, setMsg] = useState("")
   const [showPopup, setShowPopup] = useState(false)
+
   const { users, selectedUser, setUsers } = useChat()
+
   const user = users.find(u => u.id === selectedUser)
+
   const navigate = useNavigate()
 
   if (!user) {
@@ -20,7 +23,6 @@ export default function Chat() {
   const handleChange = (event) => {
     setMsg(event.target.value)
   }
-
   const handleSubmit = (event) => {
     event.preventDefault()
 
@@ -36,7 +38,8 @@ export default function Chat() {
         : u
     )
 
-    setUsers(updatedUsers) 
+    setUsers(updatedUsers)
+
     setMsg("")
   }
 

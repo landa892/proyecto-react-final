@@ -66,7 +66,6 @@ const Login = () => {
 
       </form>
       <p className="text-info">Acceso restringido • Contenido privado</p>
-      <p className="text-info">Ir a <Link to="/help">Help</Link></p>
     </main>
   )
 }
