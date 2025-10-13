@@ -5,11 +5,8 @@ import { Link, useNavigate } from "react-router-dom"
 export default function Chat() {
   const [msg, setMsg] = useState("")
   const [showPopup, setShowPopup] = useState(false)
-
   const { users, selectedUser, setUsers } = useChat()
-
   const user = users.find(u => u.id === selectedUser)
-
   const navigate = useNavigate()
 
   if (!user) {
