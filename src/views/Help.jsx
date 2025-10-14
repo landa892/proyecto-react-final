@@ -1,8 +1,10 @@
 import { Link } from "react-router-dom"
 
 const Help = () => {
+  const theme = localStorage.getItem("theme") || "light"
+
   return (
-    <main className="help-main">
+    <main className={`help-main theme-${theme}`}>
       <h1 className="help-title">Ayuda y Documentación del Chat</h1>
 
       <section className="help-section">

@@ -1,16 +1,23 @@
-import { useState } from "react"
+import { useState, useEffect } from "react"
 import { useChat } from "../context/ChatContext"
 import { Link, useNavigate } from "react-router-dom"
 
 export default function Chat() {
   const [msg, setMsg] = useState("")
   const [showPopup, setShowPopup] = useState(false)
-
+  const [theme, setTheme] = useState(() => localStorage.getItem("theme") || "light")
   const { users, selectedUser, setUsers } = useChat()
-
   const user = users.find(u => u.id === selectedUser)
-
   const navigate = useNavigate()
+
+  useEffect(() => {
+    document.body.classList.remove("theme-light", "theme-dark")
+    document.body.classList.add(theme === "dark" ? "theme-dark" : "theme-light")
+    localStorage.setItem("theme", theme)
+    return () => {
+      document.body.classList.remove("theme-light", "theme-dark")
+    }
+  }, [theme])
 
   if (!user) {
     return (
@@ -23,6 +30,7 @@ export default function Chat() {
   const handleChange = (event) => {
     setMsg(event.target.value)
   }
+
   const handleSubmit = (event) => {
     event.preventDefault()
 
@@ -63,10 +71,10 @@ export default function Chat() {
           <div className="popup">
             <h2>Configuración de Chat</h2>
             <h3>Cambiar tema:</h3>
-            <select name="" id="">
-              <option value="">Claro</option>
-              <option value="">Oscuro</option>
-            </select><br></br>
+            <select value={theme} onChange={e => setTheme(e.target.value)}>
+              <option value="light">Claro</option>
+              <option value="dark">Oscuro</option>
+            </select>
             <button onClick={handleClosePopup}>Cerrar</button>
           </div>
         </section>

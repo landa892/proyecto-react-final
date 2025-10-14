@@ -275,6 +275,136 @@ form .text-info {
   margin-top: 10px;
 }
 
+.help-main {
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.help-title {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #2c3e50;
+  text-align: center;
+}
+
+.help-section {
+  margin-bottom: 2rem;
+}
+
+.help-subtitle {
+  font-size: 1.2rem;
+  color: #34495e;
+  margin-bottom: 0.5rem;
+}
+
+.help-list {
+  padding-left: 1.5rem;
+}
+
+.help-list li {
+  margin-bottom: 0.5rem;
+  color: #555;
+}
+
+.help-text {
+  color: #444;
+  line-height: 1.6;
+}
+
+.help-info {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.help-info a {
+  color: #2980b9;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.2s;
+}
+
+.help-info a:hover {
+  color: #1abc9c;
+}
+
+
+.theme-dark body,
+.theme-dark {
+  background: #181a20;
+}
+
+.theme-dark .help-main {
+  background: #232532;
+  color: #e3e3e3;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.18);
+}
+
+.theme-dark .help-title,
+.theme-dark .help-subtitle,
+.theme-dark .help-list li,
+.theme-dark .help-text {
+  color: #e3e3e3;
+}
+
+.theme-dark .help-info a {
+  color: #1abc9c;
+}
+
+
+.theme-dark,
+.theme-dark #root {
+  background: #181a20;
+  color: #e3e3e3;
+}
+
+.theme-dark .chat,
+.theme-dark .sidebar,
+.theme-dark .popup {
+  background: #232532;
+  color: #e3e3e3;
+}
+
+.theme-dark .chat-header {
+  background: #181a20;
+  color: #e3e3e3;
+}
+
+.theme-dark .chat-messages {
+  background: #181a20;
+}
+
+.theme-dark .message {
+  background: #232532;
+  color: #e3e3e3;
+}
+
+.theme-dark .chat-footer input {
+  background: #232532;
+  color: #e3e3e3;
+  border: 1px solid #444;
+}
+
+.theme-dark .chat-footer button {
+  background: #232532;
+  color: #e3e3e3;
+}
+
+.theme-dark .search {
+  background: #232532;
+  color: #e3e3e3;
+  border-bottom: 1px solid #444;
+}
+
+.theme-dark .chat-actions button:last-child {
+  color: #fff;
+  font-weight: bold;
+}
+
 @media (max-width: 480px) {
   .sidebar {
     display: none;
